@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>全球算力租赁战略图谱 | AI Compute Leasing Wiki</title>
+    <meta
+      name="description"
+      content="全球重点公司在算力租赁、GPU 云、智算中心和 AI 基础设施领域的战略布局专题库，覆盖 A 股上市公司与全球相关企业。"
+    />
+    <meta property="og:title" content="全球算力租赁战略图谱" />
+    <meta
+      property="og:description"
+      content="按地区、业务模式、资本市场表现梳理算力租赁领域的重点公司。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0e1a2a" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>算力租赁战略图谱</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" aria-label="主导航" data-nav>
+        <a href="#map">产业地图</a>
+        <a href="#a-share">A股公司</a>
+        <a href="#global">全球企业</a>
+        <a href="#market">市场对比</a>
+        <a href="#sources">资料来源</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Compute Leasing Wiki</p>
+          <h1 id="hero-title">全球算力租赁公司的战略布局，一张图看清。</h1>
+          <p class="hero-lede">
+            基于两份 0608 深度报告重构：覆盖 A 股上市公司分层、转型前后估值、合同与设备路径、海外 GPU 云对标、政策冲击和风险验证指标。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#a-share">查看 A 股表现</a>
+            <a class="button button-secondary" href="#global">浏览全球公司</a>
+          </div>
+        </div>
+        <aside class="hero-visual" aria-label="算力租赁产业结构图">
+          <div class="mesh-node supply">GPU / 电力 / 机房</div>
+          <div class="mesh-node platform">调度平台与云服务</div>
+          <div class="mesh-node demand">模型训练 / 推理 / 企业应用</div>
+          <div class="mesh-line one"></div>
+          <div class="mesh-line two"></div>
+          <div class="hero-metrics">
+            <div>
+              <span>研究范围</span>
+              <strong>30+ 企业</strong>
+            </div>
+            <div>
+              <span>A股重点样本</span>
+              <strong>16 家</strong>
+            </div>
+            <div>
+              <span>数据截止</span>
+              <strong>2026-06-08</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="notice-band">
+        <div>
+          <strong>阅读提示</strong>
+          <p>
+            页面用于产业研究与信息展示，不构成投资建议。A 股涨跌幅、PE/PB、市值和收入占比主要依据用户提供的两份 0608 报告整理，精确交易数据请以 Wind/iFinD/交易所披露为准。
+          </p>
+        </div>
+      </section>
+
+      <section class="section-pad report-section" id="brief" aria-labelledby="brief-title">
+        <div class="section-heading">
+          <p class="eyebrow">Executive Brief</p>
+          <h2 id="brief-title">核心判断：从概念爆发进入业绩验证与估值重塑。</h2>
+          <p>报告口径认为，A 股算力租赁板块已走过“概念爆发→业绩兑现→估值重塑”三段式行情，真转型与蹭概念分化显著。</p>
+        </div>
+        <div class="insight-grid" data-insights></div>
+      </section>
+
+      <section class="section-pad" id="map" aria-labelledby="map-title">
+        <div class="section-heading">
+          <p class="eyebrow">Industry Map</p>
+          <h2 id="map-title">算力租赁不是单一生意，而是一条资本密集型链条。</h2>
+          <p>它横跨芯片采购、机房和电力、服务器运维、云平台调度、客户合约与金融杠杆。</p>
+        </div>
+        <div class="pillar-grid" data-pillars></div>
+      </section>
+
+      <section class="section-pad report-section" id="model" aria-labelledby="model-title">
+        <div class="section-heading">
+          <p class="eyebrow">Business Model</p>
+          <h2 id="model-title">从“裸算力出租”到“Token 工厂”。</h2>
+          <p>算力租赁的估值差异，来自合同期限、设备来源、出租率、毛利率、客户集中度和是否能参与 Token 分成。</p>
+        </div>
+        <div class="table-panel" data-model-table></div>
+      </section>
+
+      <section class="section-pad a-share-section" id="a-share" aria-labelledby="ashare-title">
+        <div class="section-heading wide-heading">
+          <div>
+            <p class="eyebrow">A-share Watchlist</p>
+            <h2 id="ashare-title">A 股上市公司的算力租赁布局与市场表现</h2>
+            <p>按报告梯队重建样本：真实兑现、IDC→AIDC、AI服务器制造、布局期和警示案例，并对比开展业务前后的估值差异。</p>
+          </div>
+          <div class="filter-row" data-ashare-filters aria-label="A股公司筛选"></div>
+        </div>
+        <div class="market-summary" data-market-summary></div>
+        <div class="company-grid" data-ashare-companies></div>
+      </section>
+
+      <section class="section-pad" id="global" aria-labelledby="global-title">
+        <div class="section-heading wide-heading">
+          <div>
+            <p class="eyebrow">Global Players</p>
+            <h2 id="global-title">全球范围内的相关企业</h2>
+            <p>覆盖 AI 原生 GPU 云、能源驱动型数据中心、传统云厂商和机房基础设施公司。</p>
+          </div>
+          <div class="filter-row" data-global-filters aria-label="全球公司筛选"></div>
+        </div>
+        <div class="company-grid global-grid" data-global-companies></div>
+      </section>
+
+      <section class="section-pad market-section" id="market" aria-labelledby="market-title">
+        <div class="section-heading">
+          <p class="eyebrow">Market Lens</p>
+          <h2 id="market-title">转型前后估值切换：PE 让位于 PS、PB 和单 P 算力定价。</h2>
+          <p>条形图展示报告口径的市值变化幅度或概念回撤强弱；下方补充市场情绪周期与可持续性判断。</p>
+        </div>
+        <div class="chart-shell">
+          <div class="chart" data-market-chart></div>
+          <div class="chart-notes">
+            <h3>市场情绪周期</h3>
+            <div class="timeline" data-cycle></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad report-section" id="risk" aria-labelledby="risk-title">
+        <div class="section-heading">
+          <p class="eyebrow">Risk Matrix</p>
+          <h2 id="risk-title">七类风险决定估值溢价能否留住。</h2>
+          <p>报告强调：当前基本面尚未恶化，但 Q2 业绩、租金拐点、BIS 执行力度和客户资本开支是后续验证核心。</p>
+        </div>
+        <div class="risk-grid" data-risks></div>
+        <div class="watch-panel" data-watchlist></div>
+      </section>
+
+      <section class="section-pad" id="sources" aria-labelledby="sources-title">
+        <div class="section-heading">
+          <p class="eyebrow">Sources</p>
+          <h2 id="sources-title">资料来源与更新口径</h2>
+          <p>页面优先使用上市公司公告、年报、交易所/证监会披露文件、公司官网与主流财经媒体。</p>
+        </div>
+        <div class="source-list" data-sources></div>
+      </section>
+    </main>
+
+    <aside class="detail-panel" aria-hidden="true" data-detail-panel>
+      <div class="detail-backdrop" data-close-detail></div>
+      <section class="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+        <button class="icon-button close-button" type="button" aria-label="关闭详情" data-close-detail>
+          <span aria-hidden="true">×</span>
+        </button>
+        <div data-detail-content></div>
+      </section>
+    </aside>
+
+    <footer class="site-footer">
+      <div>
+        <strong>全球算力租赁战略图谱</strong>
+        <p>面向产业研究、公司比较和资本市场观察的静态 Wiki 页面。</p>
+      </div>
+      <p>Copyright <span data-year></span>. Research snapshot, not investment advice.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
